@@ -3,6 +3,10 @@ import Link from 'next/link';
 import { AlertCircle, ArrowLeft, CheckCircle, Home, Package } from 'lucide-react';
 import { DOXIE_DYNASTY } from '@/lib/doxie-product';
 import { stripe, STRIPE_CONFIG } from '@/lib/stripe';
+import { createHash } from 'node:crypto';
+import { googlePurchase, type GooglePurchase } from '@/lib/google-purchase';
+import { GooglePurchaseEvent } from '@/components/GoogleMeasurement';
+import { PRODUCT } from '@/lib/product-catalog';
 
 export const dynamic = 'force-dynamic';
 
@@ -17,6 +21,7 @@ type OrderConfirmation = {
   quantity: number;
   reference: string;
   total: string;
+  purchase: GooglePurchase | null;
 };
 
 function CommerceHeader() {
@@ -90,6 +95,10 @@ async function getOrderConfirmation(sessionId: string): Promise<OrderConfirmatio
       quantity,
       reference: session.id,
       total: formatTotal(session.amount_total, session.currency),
+      purchase: googlePurchase(session, createHash('sha256').update(session.id).digest('hex'), productItems.map(item => ({
+        item_id: PRODUCT.id, item_name: DOXIE_DYNASTY.NAME,
+        price: (item.amount_total - (item.amount_tax ?? 0)) / 100 / (item.quantity ?? 1), quantity: item.quantity ?? 1,
+      }))),
     };
   } catch (error) {
     console.error('Unable to verify Checkout Session:', error);
@@ -137,6 +146,7 @@ export default async function SuccessPage({ searchParams }: SuccessPageProps) {
 
   return (
     <div className="commerce-shell">
+      <GooglePurchaseEvent purchase={order.purchase} />
       <CommerceHeader />
       <main className="confirmation-main">
         <section className="confirmation-card">

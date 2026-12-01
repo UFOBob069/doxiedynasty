@@ -421,6 +421,7 @@ export default function Home() {
           <a href="#faq">FAQ</a>
           <a href={directCheckoutUrl}>Buy direct</a>
           <Link href="/product#shipping-returns">Shipping &amp; returns</Link>
+          <Link href="/privacy">Privacy</Link>
           <a href="https://www.amazon.com/dp/B0H1NL53PX" target="_blank" rel="noopener noreferrer">Amazon</a>
           <a href={contactUrl}>Contact</a>
         </div>

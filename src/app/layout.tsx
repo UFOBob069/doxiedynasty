@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Bitter, Montserrat } from "next/font/google";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
+import { GoogleMeasurement } from '@/components/GoogleMeasurement';
 
 const display = Bitter({
   variable: "--font-display",
@@ -56,7 +57,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <head>
         <link rel="describedby" type="text/plain" href="/llms.txt" title="Doxie Dynasty public reference index" />
       </head>
-      <body className={`${display.variable} ${body.variable}`}>{children}</body>
+      <body className={`${display.variable} ${body.variable}`}>{children}<GoogleMeasurement /></body>
     </html>
   );
 }
