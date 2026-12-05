@@ -123,7 +123,7 @@ export default function Home() {
         </a>
       </header>
       <nav className="home-resources" aria-label="Rules and card list">
-        <a href="/gameplay"><BookOpen size={18} aria-hidden="true" /> How to play</a>
+        <a className="mobile-gameplay-link" href="/gameplay"><BookOpen size={18} aria-hidden="true" /> How to play</a>
         <a href={rulesPdfUrl} download><Download size={18} aria-hidden="true" /> Download rules PDF</a>
         <a href="/gameplay#checklist"><ListChecks size={18} aria-hidden="true" /> All card names</a>
       </nav>
@@ -147,7 +147,6 @@ export default function Home() {
               >
                 Buy now — ${PRODUCT.price} <ArrowUpRight size={17} aria-hidden="true" />
               </a>
-              <a className="button button-outline" href="/gameplay"><BookOpen size={17} aria-hidden="true" /> How to play</a>
             </div>
             <p className="direct-purchase-terms">{PRODUCT.availability.label} · Free U.S. shipping<br />{DOXIE_DYNASTY.SHIPPING_DAYS} business days · {DOXIE_DYNASTY.RETURN_DAYS}-day returns</p>
             <a className="hero-pdf-link" href={rulesPdfUrl} download><Download size={16} aria-hidden="true" /> Download full rules PDF</a>
@@ -165,7 +164,6 @@ export default function Home() {
             >
               Buy now — ${PRODUCT.price} <ArrowUpRight size={17} aria-hidden="true" />
             </a>
-            <a className="button button-outline" href="/gameplay"><BookOpen size={17} aria-hidden="true" /> How to play</a>
             <p className="direct-purchase-terms">{PRODUCT.availability.label} · Free U.S. shipping<br />{DOXIE_DYNASTY.SHIPPING_DAYS} business days · {DOXIE_DYNASTY.RETURN_DAYS}-day returns</p>
             <a className="hero-pdf-link" href={rulesPdfUrl} download><Download size={16} aria-hidden="true" /> Download rules PDF</a>
           </div>
