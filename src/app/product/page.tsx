@@ -72,7 +72,7 @@ export default function ProductPage() {
 
         <section className={styles.section} aria-labelledby="rules-title">
           <h2 id="rules-title">Learn to play</h2>
-          <p>Deal 7 cards each. Draw 1, play Doxies face up and use special cards, then discard 1. Make sets of exactly 3 sharing a fur type, color, or pattern. Finish the turn that empties the draw deck, then count points. Only played cards score.</p>
+          <p>Deal 7 cards each. Play cards from your hand, discard 1 if you can, then draw 1 from the face-down deck. Make sets of exactly 3 sharing a fur type, color, or pattern. Finish the turn that empties the draw deck, then count points. Only played cards score.</p>
           <div className={styles.actions}>
             <Link href="/gameplay"><BookOpen size={19} aria-hidden="true" /> Read the full rules</Link>
             <a href={PRODUCT.rulesPdfUrl} download><Download size={19} aria-hidden="true" /> Download rules PDF</a>

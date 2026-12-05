@@ -39,23 +39,23 @@ const quirkCards = [
 const steps = [
   {
     number: "01",
-    title: "Draw",
-    copy: "Take one card from the deck or the discard pile. Every pick can reshape your pack.",
+    title: "Build",
+    copy: "Play regular Doxies face up. Group exactly three that share a fur type, color, or pattern.",
   },
   {
     number: "02",
-    title: "Build",
-    copy: "Play Doxies face up. Group exactly three sharing fur type, color, or pattern for a set bonus.",
+    title: "Specials",
+    copy: "During your play step, you may also play Quirks and Actions. Resolve each one before the next.",
   },
   {
     number: "03",
-    title: "Unleash",
-    copy: "Play Quirks and Actions one at a time, or use a Wild to complete a matching set.",
+    title: "Discard",
+    copy: "Place one card from your hand on the discard pile. Skip this step if your hand is empty.",
   },
   {
     number: "04",
-    title: "Discard",
-    copy: "Discard one card to end your turn. Finish the turn that empties the draw deck, then score.",
+    title: "Draw",
+    copy: "Draw one card from the face-down deck to end your turn. When the deck empties, finish the turn and score.",
   },
 ];
 
@@ -237,8 +237,8 @@ export default function Home() {
           <p className="eyebrow">ONE TURN. FOUR MOVES.</p>
           <h2>Build a dynasty in minutes.</h2>
           <p>
-            Deal 7 cards to each player. Draw 1, play Doxies face up and use
-            special cards, then discard 1. Only cards played to the table score.
+            Deal 7 cards to each player. Play cards from your hand, discard 1 if you can,
+            then draw 1 from the face-down deck. Only cards played to the table score.
           </p>
           <div className="rules-actions">
             <a className="button rules-read-link" href="/gameplay"><BookOpen size={18} aria-hidden="true" /> Read the full rules</a>
@@ -284,7 +284,7 @@ export default function Home() {
             <span>01</span>
             <h3>Easy to bring to the table</h3>
             <p>
-              Draw a card, build matching packs, play a quirk, and keep your
+              Play a Doxie, build matching packs, try a quirk, and keep your
               dynasty growing. New players can join quickly without slowing down game night.
             </p>
           </article>

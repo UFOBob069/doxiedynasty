@@ -1,5 +1,5 @@
 {
-  "version": "Full rules v1.1 | September 19, 2026",
+  "version": "Full rules v1.2 | December 4, 2026",
   "intro": "Build the highest-scoring face-up collection of Doxies. Play for base points, group matching Doxies into sets, and use special cards to change the game.",
   "edition": "These complete rules cover the 90-card deck, including six Wild Doxies. They replace the abbreviated rules insert where it differs. Have an 84-card deck without Wilds? Use the same rules and skip the Wild section. Set aside any Joker, rules, or reference cards; they are not part of the playing deck.",
   "sections": [
@@ -8,16 +8,16 @@
       "items": [
         { "title": "Choose a dealer", "text": "Play with 2-6 players. Choose a dealer at random. The player to their left starts; play continues clockwise." },
         { "title": "Deal 7 cards each", "text": "Shuffle all 90 playing cards together: 66 regular Doxies, 6 Wild Doxies, 12 Quirks, and 6 Actions. Deal 7 cards face down to each player. Keep your hand hidden." },
-        { "title": "Make the piles", "text": "Place the remaining cards face down as the draw deck. Turn its top card face up to start the discard pile. Revealing a special card does not activate it." },
+        { "title": "Make the piles", "text": "Place the remaining cards face down as the draw deck. Leave an empty space beside it for face-up discards. The first discarded card starts that pile. All draws come from the face-down deck." },
         { "title": "Leave room for your Dynasty", "text": "Each player needs space for their face-up Doxies and scoring cards. Leave a separate shared space for used special cards, away from the discard pile. Have paper handy for the final score." }
       ]
     },
     {
       "id": "your-turn", "title": "2. Take your turn", "pdfPage": 1,
       "items": [
-        { "title": "Draw 1", "text": "Take either the top card of the face-down deck or the top card of the discard pile into your hand. Choose one source, not both. If the discard pile is empty, draw from the deck." },
-        { "title": "Play and build", "text": "Play any number of regular Doxies face up in front of you, individually or in complete sets. You may form sets from your ungrouped face-up Doxies and cards in your hand. Play Wilds only into a valid set. You may also play any number of Quirk or Action cards, one at a time, before or after playing Doxies. Newly drawn cards can be played this turn. Playing nothing is allowed." },
-        { "title": "Discard 1", "text": "Place 1 card from your hand face up on the discard pile to end your turn. A discard never activates an ability. If your hand is empty, skip this discard. There is no hand-size limit and no automatic refill to 7 cards." },
+        { "title": "Play and build", "text": "Play any number of Doxies and special cards from your hand, in any order. Play regular Doxies individually or in complete sets. You may form sets using ungrouped face-up Doxies and cards in hand. Play Wilds only into a valid set. Resolve each special before playing another. You may also play nothing." },
+        { "title": "Discard 1", "text": "If you still have cards in hand, choose 1 and place it face up on the discard pile. If your hand is empty, skip this step and go straight to your draw. Discarding a card never activates its ability." },
+        { "title": "Draw 1", "text": "Draw exactly 1 card from the top of the face-down deck to end your turn, even if you played nothing or had nothing to discard. Keep that card in your hand. Play passes clockwise. There is no refill to 7 or hand-size limit." },
         { "title": "Let each effect finish", "text": "Announce a special card and its target, then pause for Stubborn before resolving it. Complete one effect before starting another. Only Stubborn and Treat Magnet may be played outside your own turn; their timing is explained below." }
       ]
     },
@@ -27,7 +27,7 @@
         { "title": "Only played cards score", "text": "Your Dynasty is everything you have played face up in front of you. Cards left in your hand score 0. A regular Doxie can be played alone and still earns its printed base points. It does not need a set to score." },
         { "title": "Complete sets stay together", "text": "Place each completed set in its own group and announce the shared trait. You cannot voluntarily split it, swap a member, move its Wild, or return its cards to your hand. You may keep forming new sets from ungrouped cards on your own turn. You cannot add a fourth card to a completed set." },
         { "title": "Sets can be attacked", "text": "Vet Visit can remove a Doxie or Wild from an opponent's completed set. Discard the removed card. Any remaining regular Doxies become ungrouped face-up cards, keeping their base points but losing the set bonus. Any remaining Wild returns to its owner's hand. The owner may form new sets on their next turn." },
-        { "title": "Special cards are used once", "text": "After resolving a Quirk or Action, put it in the separate used-special-card area, not the draw or discard pile. Keep scoring cards face up beside their owner's Dynasty instead. Either way, a played special cannot be picked up or played again this game. An unplayed special discarded from a hand can still be picked up and played later." }
+        { "title": "Special cards are used once", "text": "After a Quirk or Action resolves, place it in the separate used-special-card area. Keep scoring cards face up beside their owner’s Dynasty. Cards in the discard pile and used area stay there for the rest of the game." }
       ]
     },
     {
@@ -58,21 +58,21 @@
       "items": [
         { "title": "Bear + Stella + Olive = 11", "text": "Bear is a 1-point Mini; Stella and Olive are 2-point Standards. All three are Brindle, so they form one valid set: 1 + 2 + 2 base points + 6 set points = 11 points. Their different colors and fur types do not matter for this Brindle match." },
         { "title": "Add a Long Hair Doxie", "text": "Play Layla, a 2-point Long Hair Standard, on her own. Bear supplies Smooth and Stella or Olive supplies Wire, so you now earn the one-time Dynasty bonus: 11 + 2 + 5 = 18 points. Snuggle Power brings that to 20. Royal Heir would double the final total to 40." },
-        { "title": "Example turn", "text": "You have Bear and Stella in your hand. Draw Olive, play those three as a Brindle set, optionally play a special card, then discard 1 remaining card. The set is worth 11 if it is still complete at the end. You can also play Bear and Stella separately now and complete the set on a later turn." }
+        { "title": "Example turn", "text": "Bear, Stella, and Olive are in your hand. Play them together and announce Brindle as their shared pattern. Discard 1 remaining card, then draw 1 from the face-down deck to end your turn. Your set is worth 11 points if it is still complete at final scoring." }
       ]
     },
     {
       "id": "ending", "title": "7. End the game", "pdfPage": 3,
       "items": [
-        { "title": "Finish the turn that empties the deck", "text": "When the last draw-deck card is taken, including by a special effect, finish the current player's play and discard steps, then score immediately. No other player gets a final turn, and Zoomies cannot start an extra turn after the deck is empty. If an effect asks for more cards than remain, draw only the available cards. Never reshuffle the discard pile." },
-        { "title": "Highest score wins", "text": "The highest total wins the title Doxie Dynasty Ruler. Tied players share the win. Emptying your hand does not end the game; on your next turn, draw 1 and continue normally." }
+        { "title": "Finish the turn that empties the deck", "text": "If your end-of-turn draw takes the last card, score immediately. If a special empties the deck earlier, finish the current turn, including the discard if possible, then score. Skip any remaining draws once the deck is empty. No extra turn follows, even from Zoomies. Leave the discards in their pile." },
+        { "title": "Highest score wins", "text": "The highest total wins the title Doxie Dynasty Ruler. Tied players share the win. An empty hand skips the discard and still draws 1 at the end of the turn while cards remain in the deck." }
       ]
     }
   ],
-  "specialIntro": "These explanations expand the short text on each card. Unless listed as a reaction, play a special during your own play step. All extra draws come from the draw deck unless the card specifically uses the discard pile. If a card requires a target and no legal target exists, you cannot play it. Carry out as much of an otherwise legal effect as possible.",
+  "specialIntro": "These explanations expand the short text on each card. Unless listed as a reaction, play a special during your own play step. All draws, including extra draws, come from the face-down deck. You can play cards gained during your play step right away. If a card requires a target and no legal target exists, you cannot play it. Carry out as much of an otherwise legal effect as possible.",
   "quirks": [
     { "name": "Burrower", "timing": "Your turn", "text": "Choose an opponent with cards in hand and look at that hand. Take 1 regular Doxie that shares a fur type, color, or pattern with a regular Doxie in your hand or on your table; reveal both matching cards, then add the stolen card to your hand. You cannot steal a Wild or special. If there is no match, take nothing and the Quirk is still used." },
-    { "name": "Zoomies", "timing": "Your turn", "text": "Finish your current turn, including its discard. Then take one full extra draw-play-discard turn before play moves clockwise. If the draw deck is empty, the game ends and the extra turn is lost." },
+    { "name": "Zoomies", "timing": "Your turn", "text": "Finish your turn, including the discard if possible and the end-of-turn draw. Then take another full turn: play, discard, draw 1. If the draw deck is empty, score immediately and skip the extra turn." },
     { "name": "Royal Heir", "timing": "Keep beside your Dynasty", "text": "Keep this card face up. At the end, double your entire score after all bonuses. Here, 'this round' means this whole game, not your current turn. It does not double individual effects as you play them." },
     { "name": "Stubborn", "timing": "Reaction", "text": "Play from your hand immediately after any opponent announces a Quirk or Action, before it takes effect. Cancel that entire card, even if it affects several players. Both cards are used and set aside; no part of the canceled effect happens. You cannot undo an already resolved effect or block a normal draw, discard, Doxie, or set." },
     { "name": "Snuggle Power", "timing": "Keep beside your Dynasty", "text": "Gain 2 points. Keep the card face up as a reminder and count those 2 points once in final scoring. It is not a Doxie and cannot join a set." },
@@ -80,20 +80,20 @@
     { "name": "Pack Leader", "timing": "Keep beside your Dynasty", "text": "Keep this card face up. At final scoring, add 1 point per complete set you have, including sets formed after you played it. That is +1 per set, not +1 per card." },
     { "name": "Drama Queen", "timing": "Your turn", "text": "Choose an opponent with cards in hand. They choose and discard 2 cards from their hand, or their only card if they have just 1. They choose the order, determining which card is on top. Their face-up Dynasty is unaffected." },
     { "name": "Nap Time", "timing": "Your turn", "text": "The next player clockwise skips their next scheduled turn once. Keep this card in front of them as a reminder, then move it to the used area after that turn is skipped. Any Zoomies extra turn happens before moving clockwise." },
-    { "name": "Treat Magnet", "timing": "Reaction or your turn", "text": "Once, take the top discard into your hand as an extra pickup. Play this card between fully resolved actions, even on another player's turn or just after a discard, before the next turn or final scoring begins. You cannot interrupt a draw or effect. It does not replace your normal draw or grant a turn. It is used once, not a permanent unlimited ability." },
+    { "name": "Treat Magnet", "timing": "Reaction or your turn", "text": "Draw 1 extra card from the face-down deck, then set Treat Magnet aside in the used-special-card area. You may play it between fully resolved actions, including during another player’s turn. Finish the current draw or effect first. You still take your normal end-of-turn draw if the deck has cards. Use this rule even if your printed card mentions the discard pile." },
     { "name": "Tail Wag Boost", "timing": "Attach to one complete set", "text": "Choose one of your complete sets and place this card beside it. That set earns +1 per member, or +3 total, at final scoring. If Vet Visit breaks the set, this bonus is lost; move Tail Wag Boost to the used area. It cannot be moved to another set." },
     { "name": "Chaos Pup", "timing": "Your turn", "text": "After taking Chaos Pup out of your hand, note how many cards each player holds. Combine only those hand cards, shuffle, and redeal each player the same number they contributed. Start left of the active player and deal clockwise, skipping players whose allotment is full. Face-up cards and all piles stay put. This does not use the draw deck." }
   ],
   "actions": [
     { "name": "Dog Park", "timing": "Your turn", "text": "Every player draws 1 from the draw deck, starting with you and moving clockwise. If the deck runs out, later players receive no card. Finish your turn, then score." },
     { "name": "Vet Visit", "timing": "Your turn", "text": "Choose a complete set belonging to an opponent and discard 1 Doxie or Wild from it. The set breaks: remaining regular Doxies stay face up as ungrouped cards and any remaining Wild returns to its owner's hand. Remove an attached Tail Wag Boost to the used area. You cannot target an ungrouped Doxie or a scoring special." },
-    { "name": "Puppy Surprise", "timing": "Your turn", "text": "Draw 2 extra cards from the draw deck into your hand. This works like Dig Master; you may play the new cards this turn and still have only the usual end-of-turn discard." },
+    { "name": "Puppy Surprise", "timing": "Your turn", "text": "Draw 2 extra cards from the face-down deck into your hand. You may play them during this play step. Then finish your turn with the usual discard and draw." },
     { "name": "Training Day", "timing": "Your turn", "text": "Choose an opponent. Both of you must have at least 1 other card in hand. Choose 1 card from your own hand and take 1 random face-down card from theirs; give them your chosen card in exchange. Do not inspect their hand. Face-up Doxies, sets, and scoring cards cannot be swapped." },
-    { "name": "Fetch Frenzy", "timing": "Your turn", "text": "Starting with you and moving clockwise, each player with cards in hand chooses and discards 1. After everyone has discarded, each player who discarded draws 1 from the deck in the same order, while cards remain. Empty-handed players do neither. Finish the whole effect before any Treat Magnet pickup. You still discard normally to end your turn." },
+    { "name": "Fetch Frenzy", "timing": "Your turn", "text": "Starting with you and moving clockwise, each player with cards in hand chooses and discards 1. After everyone has discarded, each player who discarded draws 1 from the deck in the same order, while cards remain. Empty-handed players do neither. Finish the whole effect before another card is played. Then continue your turn as usual." },
     { "name": "Treat Time", "timing": "Keep beside your Dynasty", "text": "Gain 2 points. Keep this card face up as a reminder and count it once at final scoring, just like Snuggle Power. Although it is an Action, its printed bonus does score points." }
   ],
   "checklistIntro": "Find your doxie's name in the complete 90-card master list: 66 regular Doxies, 6 Wilds, 12 Quirks, and 6 Actions. Regular Doxie names are listed alphabetically. The rules insert and any bonus Joker are not included in that total.",
-  "regularNames": ["Abby","Annie","Archie","Bailey","Bear","Bella","Bentley","Bruno","Buddy","Charlie","Chloe","Coco","Cooper","Daisy","Dexter","Duke","Ellie","Finn","Frankie","George","Gracie","Gus","Hank","Harley","Henry","Honey","Jack","Jax","Layla","Leo","Lily","Lola","Louie","Lucy","Luna","Maggie","Max","Millie","Milo","Minnie","Molly","Murphy","Nala","Olive","Oliver","Ollie","Oscar","Penny","Pepper","Piper","Riley","Rocky","Rosie","Roxy","Ruby","Sadie","Sam","Scout","Sophie","Stella","Thor","Tucker","Willow","Winston","Zeus","Zoey"],
+  "regularNames": ["Abby","Andre","Annie","Archie","Bailey","Bear","Bella","Bentley","Bruno","Charlie","Chloe","Coco","Cooper","Daisy","Dexter","Duke","Ellie","Finn","Frankie","George","Gracie","Gus","Hank","Harley","Henry","Honey","Jack","Jax","Layla","Leo","Lily","Louie","Lucy","Luna","Maggie","Max","Millie","Milo","Minnie","Molly","Murphy","Nala","Olive","Oliver","Ollie","Oscar","Penny","Pepper","Piper","Riley","Rocky","Rosie","Roxy","Ruby","Sadie","Sam","Scout","Sophie","Stella","Teddy","Thor","Tucker","Willow","Winston","Zeus","Zoey"],
   "samples": [
     { "name": "Max", "size": "Mini", "points": 1, "fur": "Smooth", "color": "Red", "pattern": "Brindle" },
     { "name": "Bella", "size": "Standard", "points": 2, "fur": "Smooth", "color": "Cream", "pattern": "Brindle" },
@@ -104,9 +104,9 @@
   ],
   "wildNames": ["Ace", "Nova", "Ziggy", "Mocha", "Dash", "Loki"],
   "faqs": [
-    { "question": "How many cards do we start with?", "answer": "7 cards each, dealt face down. Turn over 1 additional card from the remaining deck to start the discard pile. The first player draws before playing." },
+    { "question": "How many cards do we start with?", "answer": "Deal 7 cards face down to each player. Keep the remaining deck face down and leave the discard space empty. The player to the dealer’s left plays first." },
     { "question": "Do cards in my hand score? Must I put down a set?", "answer": "Only cards played face up score. You can play regular Doxies individually for base points, then group them into valid sets on your turn. Wilds must be played directly into a complete set." },
-    { "question": "What exactly can I do on my turn?", "answer": "Draw 1, play any number of Doxies and special cards in any order while resolving effects one at a time, then discard 1 if you still have a card. You may play nothing. Picking up or discarding a special does not activate it." },
+    { "question": "What exactly can I do on my turn?", "answer": "Play any number of cards from your hand, or play none. Discard 1 if you have a card left. Draw exactly 1 from the face-down deck to end your turn. The discard pile is never a source of cards." },
     { "question": "My printed rules say 84 cards, 3 or more, or end when a hand is empty. Which do we use?", "answer": "Use this complete guide consistently: 90 cards with Wilds, sets of exactly 3, and finish the current turn when the draw deck empties. Empty hands do not end play. An 84-card deck without Wilds uses the same procedure, simply omitting Wilds. The updated guide also clarifies that Treat Time earns its printed +2 points." },
     { "question": "Can I move cards out of a completed set?", "answer": "No. Sets stay together unless a card effect breaks them. After Vet Visit, remaining regular Doxies become ungrouped face-up cards and a remaining Wild goes back to its owner's hand. Regroup only on your own turn." },
     { "question": "Can the same Doxie earn a set bonus and a Dynasty bonus?", "answer": "Yes. A regular Doxie may help meet the three-fur-type Dynasty goal while belonging to one matching set. It cannot belong to two sets, and the Dynasty bonus is awarded only once." },

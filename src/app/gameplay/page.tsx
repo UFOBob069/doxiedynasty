@@ -57,7 +57,7 @@ export default function Gameplay() {
               <div><dt>2-6</dt><dd>players</dd></div>
               <div><dt>90</dt><dd>playing cards</dd></div>
               <div><dt>7</dt><dd>cards to start</dd></div>
-              <div><dt>Draw. Play. Discard.</dt><dd>every turn</dd></div>
+              <div><dt>Play. Discard. Draw 1.</dt><dd>every turn</dd></div>
             </dl>
             <div className={styles.actions}>
               <a className={`button button-gold ${styles.download}`} href="/downloads/doxie-dynasty-full-rules.pdf" download><Download size={19} aria-hidden="true" /> Download full rules (PDF)</a>
@@ -78,7 +78,7 @@ export default function Gameplay() {
             {rules.sections.map(section => (
               <section key={section.id} id={section.id} className={styles.section} aria-labelledby={`${section.id}-title`}>
                 <h2 id={`${section.id}-title`}>{section.title}</h2>
-                {section.id === "your-turn" && <p className={styles.sequence}>DRAW 1 <ArrowRight aria-hidden="true" size={18} /> PLAY <ArrowRight aria-hidden="true" size={18} /> DISCARD 1</p>}
+                {section.id === "your-turn" && <p className={styles.sequence}>PLAY <ArrowRight aria-hidden="true" size={18} /> DISCARD 1 <ArrowRight aria-hidden="true" size={18} /> DRAW 1</p>}
                 {section.id === "example" && (
                   <div className={styles.cardExample}>
                     {exampleCards.map(card => <figure key={card.name}>
