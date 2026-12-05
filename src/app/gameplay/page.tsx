@@ -7,7 +7,7 @@ import styles from "./page.module.css";
 
 export const metadata: Metadata = {
   title: "How to Play Doxie Dynasty | Full Rules & Card Checklist",
-  description: "Deal 7 cards, build your face-up Dynasty, and learn every turn, matching set, Wild, Quirk, and Action. Includes the full downloadable rules PDF.",
+  description: "Deal 7 cards, build your face-up Dynasty, and learn every turn, matching set, Wild, Quirk, and Action. Watch the how-to-play video or download the full rules PDF.",
   alternates: { canonical: "/gameplay" },
   openGraph: {
     title: "Doxie Dynasty: Full Gameplay Rules",
@@ -49,21 +49,32 @@ export default function Gameplay() {
       </header>
       <main id="rules">
         <section className={styles.intro} aria-labelledby="gameplay-title">
-          <div className={styles.width}>
-            <p className={styles.kicker}><BookOpen size={18} aria-hidden="true" /> THE COMPLETE PLAY GUIDE</p>
-            <h1 id="gameplay-title">Doxie Dynasty<span>How to play</span></h1>
-            <p className={styles.lede}>{rules.intro}</p>
-            <dl className={styles.facts}>
-              <div><dt>2-6</dt><dd>players</dd></div>
-              <div><dt>90</dt><dd>playing cards</dd></div>
-              <div><dt>7</dt><dd>cards to start</dd></div>
-              <div><dt>Play. Discard. Draw 1.</dt><dd>every turn</dd></div>
-            </dl>
-            <div className={styles.actions}>
-              <a className={`button button-gold ${styles.download}`} href="/downloads/doxie-dynasty-full-rules.pdf" download><Download size={19} aria-hidden="true" /> Download full rules (PDF)</a>
-              <a href="#setup">Start with setup <ArrowRight size={18} aria-hidden="true" /></a>
+          <div className={`${styles.width} ${styles.introGrid}`}>
+            <div>
+              <p className={styles.kicker}><BookOpen size={18} aria-hidden="true" /> THE COMPLETE PLAY GUIDE</p>
+              <h1 id="gameplay-title">Doxie Dynasty<span>How to play</span></h1>
+              <p className={styles.lede}>{rules.intro}</p>
+              <dl className={styles.facts}>
+                <div><dt>2-6</dt><dd>players</dd></div>
+                <div><dt>90</dt><dd>playing cards</dd></div>
+                <div><dt>7</dt><dd>cards to start</dd></div>
+                <div><dt>Play. Discard. Draw 1.</dt><dd>every turn</dd></div>
+              </dl>
+              <div className={styles.actions}>
+                <a className={`button button-gold ${styles.download}`} href="/downloads/doxie-dynasty-full-rules.pdf" download><Download size={19} aria-hidden="true" /> Download full rules (PDF)</a>
+                <a href="#setup">Start with setup <ArrowRight size={18} aria-hidden="true" /></a>
+              </div>
+              <p className={styles.version}>{rules.version}</p>
             </div>
-            <p className={styles.version}>{rules.version}</p>
+            <figure className={styles.watch} id="how-to-play-video">
+              <figcaption id="video-title">Watch how to play <span>1 min 57 sec</span></figcaption>
+              <video controls playsInline preload="none" aria-labelledby="video-title"
+                width={1920} height={1080} poster="/video/doxie-dynasty-how-to-play.jpg">
+                <source src="/video/doxie-dynasty-how-to-play.mp4" type="video/mp4" />
+                <track kind="captions" srcLang="en" label="English" src="/video/doxie-dynasty-how-to-play.en.vtt" />
+                <a href="/video/doxie-dynasty-how-to-play.mp4">Open the how-to-play video</a>
+              </video>
+            </figure>
           </div>
         </section>
         <div className={`${styles.width} ${styles.layout}`}>
